@@ -34,13 +34,13 @@ export function Card({
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
           <div className="min-w-0 flex-1">
             <div className="mb-2 flex items-start gap-3">
-              <Avatar className="h-10 w-10 shrink-0 rounded border border-border bg-white p-1">
+              <Avatar className="h-10 w-10 shrink-0 rounded-sm border border-border bg-white p-1">
                 <AvatarImage
                   src={image}
                   alt={company}
                   className="object-contain"
                 />
-                <AvatarFallback className="rounded text-xs font-bold text-black">
+                <AvatarFallback className="rounded-sm text-xs font-bold text-black">
                   {fallbackImage?.slice(0, 2) ?? company.slice(0, 2)}
                 </AvatarFallback>
               </Avatar>

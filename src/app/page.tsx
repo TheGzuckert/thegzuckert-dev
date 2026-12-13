@@ -68,6 +68,8 @@ export default function Home() {
 
   useEffect(() => {
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+    // Tema inicial vem da preferência do sistema, que só existe no cliente.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setDarkmode(prefersDark)
   }, [])
 
@@ -79,11 +81,15 @@ export default function Home() {
     <>
       <div ref={themeRootRef} className="relative z-10">
         <Navbar />
-        <main className="mx-auto max-w-container-max px-margin-mobile pb-section-gap pt-24 md:px-margin-desktop md:pt-28">
+        <main className="mx-auto max-w-page px-margin-mobile pb-section-gap pt-24 md:px-margin-desktop md:pt-28">
           <Hero darkmode={darkmode} onToggleDarkMode={toggleDarkMode} />
 
-          <div className="mt-16 grid grid-cols-1 gap-gutter md:grid-cols-2 lg:grid-cols-12 md:mt-24">
+          <div className="mt-16 md:mt-24">
             <Experience />
+          </div>
+
+          {/* Tecnologias e redes lado a lado, uma linha de cards cada no desktop */}
+          <div className="mt-20 grid grid-cols-1 gap-12 md:mt-28 lg:grid-cols-12 lg:gap-gutter">
             <Technologies />
             <Socials />
           </div>

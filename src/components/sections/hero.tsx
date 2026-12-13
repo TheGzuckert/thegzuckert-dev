@@ -2,11 +2,11 @@
 
 import Link from 'next/link'
 import { ArrowDown, Moon, Sun } from 'lucide-react'
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { SpotifyNowPlayingWidget } from '@/components/spotify/now-playing-widget'
 import { ScrambleText } from '@/components/effects/scramble-text'
+import { RoomCard } from '@/components/room/RoomCard'
 
 type HeroProps = {
   darkmode: boolean
@@ -17,9 +17,9 @@ export function Hero({ darkmode, onToggleDarkMode }: HeroProps) {
   return (
     <section
       id="about"
-      className="flex flex-col items-start gap-8 pb-4 pt-2 md:flex-row md:gap-gutter md:pb-6 md:pt-4"
+      className="grid scroll-mt-24 grid-cols-1 items-center gap-10 pb-4 pt-2 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-12 md:pb-6 md:pt-4"
     >
-      <div className="z-10 flex-1 space-y-8">
+      <div className="z-10 min-w-0 space-y-8">
         <div className="inline-flex items-center space-x-2 rounded-full border border-border bg-surface-container px-3 py-1">
           <span className="h-2 w-2 rounded-full bg-emerald-500" />
           <span className="font-mono text-label-sm uppercase tracking-widest text-on-surface-variant">
@@ -37,7 +37,7 @@ export function Hero({ darkmode, onToggleDarkMode }: HeroProps) {
         </div>
 
         <p className="max-w-2xl text-body-lg leading-relaxed text-on-surface-variant">
-          Atualmente, trabalho como desenvolvedor na Evolution e, no meu
+          Atualmente, trabalho como desenvolvedor na YUV e, no meu
           dia a dia, sou responsável por implementar Novas Funcionalidades, Criação de Telas Responsivas,
           Corrigir Bugs, Desenvolver APIs com Laravel e dar Manutenção em Microserviços com Go. Como profissional, sou
           apaixonado por tecnologia e estou sempre buscando aprender novas
@@ -82,23 +82,14 @@ export function Hero({ darkmode, onToggleDarkMode }: HeroProps) {
             IFSP
           </Badge>
         </div>
-      </div>
 
-      <div className="relative flex w-full flex-1 flex-col items-center gap-3 md:items-end">
-        <div className="relative h-72 w-72 md:h-96 md:w-96">
-          <Avatar className="relative z-10 h-full w-full rounded-2xl border border-border bg-card p-1">
-            <AvatarImage
-              src="/eueu.jpg"
-              alt="Gustavo Zuckert"
-              className="rounded-xl object-cover object-[center_19%]"
-            />
-            <AvatarFallback className="rounded-xl text-2xl">GZ</AvatarFallback>
-          </Avatar>
-        </div>
-        <div className="w-72 md:w-96">
+        <div className="max-w-sm">
           <SpotifyNowPlayingWidget />
         </div>
       </div>
+
+      {/* Quarto 3D no lugar da foto */}
+      <RoomCard />
     </section>
   )
 }

@@ -39,7 +39,7 @@ export function Navbar() {
 
   return (
     <nav className="fixed top-0 z-40 w-full border-b border-border bg-background/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-container-max items-center justify-between gap-4 px-margin-mobile md:h-[4.5rem] md:px-margin-desktop">
+      <div className="mx-auto flex h-16 max-w-page items-center justify-between gap-4 px-margin-mobile md:h-[4.5rem] md:px-margin-desktop">
         <Link
           href="#about"
           className="shrink-0 text-lg font-extrabold tracking-tighter text-foreground transition-opacity hover:opacity-70 md:text-xl lg:text-headline-lg"
