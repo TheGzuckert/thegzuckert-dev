@@ -94,11 +94,18 @@ export function ScrambleText({ words, className }: ScrambleTextProps) {
   const ranges = useMemo(() => getWordRanges(words), [words])
 
   const ref = useRef<HTMLSpanElement>(null)
-  const poolRef = useRef<string[]>(buildPool(text.length))
+  const poolRef = useRef<string[]>([]) // preenchido ao animar (Math.random fora do render)
   const wasVisibleRef = useRef(false)
   const isAnimatingRef = useRef(false)
   const [display, setDisplay] = useState(text)
   const [showEndCursor, setShowEndCursor] = useState(false)
+  // Se o texto mudar, volta ao texto limpo (ajuste durante o render, sem efeito em cascata).
+  const [prevText, setPrevText] = useState(text)
+  if (text !== prevText) {
+    setPrevText(text)
+    setDisplay(text)
+    setShowEndCursor(false)
+  }
 
   const runTerminalDecrypt = useCallback(async () => {
     if (isAnimatingRef.current) return
@@ -149,10 +156,6 @@ export function ScrambleText({ words, className }: ScrambleTextProps) {
     isAnimatingRef.current = false
   }, [ranges, text])
 
-  useEffect(() => {
-    setDisplay(text)
-    setShowEndCursor(false)
-  }, [text])
 
   useEffect(() => {
     const element = ref.current

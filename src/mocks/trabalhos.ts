@@ -13,10 +13,19 @@ export type Trabalho = {
 export const Trabalhos: Trabalho[] = [
   {
     id: nanoid(),
+    company: 'YUV - Your Unlimited Vision',
+    title: 'Software Engineer',
+    location: 'São Paulo - São José dos Campos',
+    date: 'Sep 2026 - Present',
+    image: '/yuv.png',
+    fallbackImage: 'YUV',
+  },
+  {
+    id: nanoid(),
     company: 'Evolution',
     title: 'Desenvolvedor Full Stack',
     location: 'São Paulo - São José dos Campos',
-    date: 'Jan 2026 - Present',
+    date: 'Jan 2026 - Sep 2026',
     image: '/mult_icon.jpeg',
     fallbackImage: 'Devhat',
   },
