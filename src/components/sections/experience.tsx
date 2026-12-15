@@ -22,7 +22,7 @@ export function Experience() {
           {Trabalhos.length} empresas · desde {since}
         </p>
         <p className="text-body-md text-on-surface-variant">
-          Do open source a produtos em produção: front-end com React e Next.js,
+          Do open source a produtos em produção: Front-end com React e Next.js,
           APIs em Laravel e Node e microsserviços em Go.
         </p>
         <Link

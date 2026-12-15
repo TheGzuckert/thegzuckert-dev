@@ -15,7 +15,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gustavo Zuckert - Fullstack Developer",
+  title: "Gustavo Zuckert - Software Engineer",
   description: "Portfólio de Gustavo Zuckert, com o meu quarto em 3D",
 };
 

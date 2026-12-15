@@ -32,17 +32,17 @@ export function Hero({ darkmode, onToggleDarkMode }: HeroProps) {
             <ScrambleText words={['GUSTAVO', 'ZUCKERT']} />
           </h1>
           <h2 className="text-3xl font-light text-on-surface-variant md:text-headline-xl">
-            Fullstack Developer
+            Software Engineer
           </h2>
         </div>
 
         <p className="max-w-2xl text-body-lg leading-relaxed text-on-surface-variant">
-          Atualmente, trabalho como desenvolvedor na YUV e, no meu
+          Atualmente, trabalho como Software Engineer na YUV e, no meu
           dia a dia, sou responsável por implementar Novas Funcionalidades, Criação de Telas Responsivas,
           Corrigir Bugs, Desenvolver APIs com Laravel e dar Manutenção em Microserviços com Go. Como profissional, sou
           apaixonado por tecnologia e estou sempre buscando aprender novas
           stacks e frameworks para aprimorar minhas habilidades como
-          desenvolvedor.
+          Desenvolvedor.
         </p>
 
         <div className="flex flex-nowrap items-center gap-2 overflow-x-auto pt-4">
@@ -88,7 +88,6 @@ export function Hero({ darkmode, onToggleDarkMode }: HeroProps) {
         </div>
       </div>
 
-      {/* Quarto 3D no lugar da foto */}
       <RoomCard />
     </section>
   )
