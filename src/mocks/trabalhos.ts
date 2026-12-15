@@ -23,7 +23,7 @@ export const Trabalhos: Trabalho[] = [
   {
     id: nanoid(),
     company: 'Evolution',
-    title: 'Desenvolvedor Full Stack',
+    title: 'Software Engineer',
     location: 'São Paulo - São José dos Campos',
     date: 'Jan 2026 - Sep 2026',
     image: '/mult_icon.jpeg',
@@ -32,7 +32,7 @@ export const Trabalhos: Trabalho[] = [
   {
     id: nanoid(),
     company: 'Log Smart',
-    title: 'Desenvolvedor Full Stack',
+    title: 'Software Engineer',
     location: 'São Paulo - São José dos Campos',
     date: 'Sep 2024 - Dez 2025',
     image: '/Logsmart.jpg',
@@ -41,7 +41,7 @@ export const Trabalhos: Trabalho[] = [
   {
     id: nanoid(),
     company: 'Devhat',
-    title: 'Desenvolvedor - Open Source',
+    title: 'Software Engineer - Open Source',
     location: 'São Paulo - Remote',
     date: 'Sep 2023 - Sep 2024',
     image: '/Devhat.jpg',
@@ -50,7 +50,7 @@ export const Trabalhos: Trabalho[] = [
   {
     id: nanoid(),
     company: 'Bten',
-    title: 'Desenvolvedor Full Stack',
+    title: 'Software Engineer',
     location: 'Estados Unidos - Remote',
     date: 'Oct 2022 - Sep 2024',
     image: '/BtenIcon.jpg',
@@ -59,7 +59,7 @@ export const Trabalhos: Trabalho[] = [
   {
     id: nanoid(),
     company: 'Corelab',
-    title: 'Desenvolvedor Full Stack',
+    title: 'Software Engineer',
     location: 'São Paulo - Remote',
     date: 'Feb 2019 - Jul 2022',
     image: '/Corelab.jpg',
